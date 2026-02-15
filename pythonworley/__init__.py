@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 
 from pythonworley.worley import *
-from pkg_resources import get_distribution
+from importlib.metadata import version
 
-__version__ = get_distribution('pythonworley').version
+__version__ = version('pythonworley')
